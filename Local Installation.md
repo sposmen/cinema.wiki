@@ -9,7 +9,7 @@ To clone this repository run:
 
 By default he application points to postgres to the DB's with the structure as:
 
-`cinema_<RUBY_ENV>`
+`cinema_<RACK_ENV>`
 
 And currently it has three environments `development`, `test` and `production`.
 
