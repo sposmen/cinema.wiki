@@ -8,12 +8,12 @@ Welcome to the cinema wiki!
 
 ### [API](API)
 
-#### [Endpoint URL](API#endpoint-url)
-
-#### [Movies](API#movies)
+- #### [Endpoint URL](API#endpoint-url)
+- #### [Movies](API#movies)
 
 ### [Local Installation](Local-Installation)
 
-#### [DB](Local-Installation#db)
+- #### [DB](Local-Installation#db)
+- #### [Test](Local-Installation#test)
 
-## [Project Flow](https://github.com/sposmen/cinema/projects/1)
+## [Project Flow](https://github.com/sposmen/cinema/projects/1?fullscreen=true)

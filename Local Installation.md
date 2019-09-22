@@ -7,21 +7,21 @@ To clone this repository run:
 
 ## DB
 
-By default he application points to postgres to the DB's with the structure as:
+By default the application points to postgres server and to DB's with the structure as:
 
 `cinema_<RACK_ENV>`
 
-And currently it has three environments `development`, `test` and `production`.
+Currently it has three environments `development`, `test` and `production`.
 
 If you don't have postgres installed in your machine there is an alternative
 option through docker-compose. 
 To see how to install docker-compose see [here](https://docs.docker.com/compose/install/)
 
-Running `docker-compose up citus-master` you will have a temporarily postgres instance.
+By running `docker-compose up citus-master` you will have a temporarily postgres instance.
 
-To avoid port conflicts, it is pointing to the `5434` one (remember that postgres default is 5432).
+To avoid port conflicts, it is pointing to the `5434` port (remember that postgres default is 5432).
 
-If you have already a postgres server. To configure you connections change them accordingly
+If you have already a postgres server, to configure you connections change them accordingly
 in the `config/environment` files.
 
 ### Migrations
