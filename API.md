@@ -1,5 +1,14 @@
 # V1
 
+## Endpoint URL
+
+URL: `https://sposmen-cinema.herokuapp.com/v1`
+
+**Headers**:
+```
+Content-Type:application/json
+```
+
 ## Movies
 
 ### Create a Movie
@@ -18,11 +27,6 @@ Attributes:
   e.g.: If the movie is shown on Monday, Wednesday and Friday the array is `[true, false, true, false, true, false, false]`
 
 Request example:
-
-Headers:
-```
-Content-Type:application/json
-```
 
 Body:
 ```json

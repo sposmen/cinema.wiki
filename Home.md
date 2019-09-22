@@ -8,6 +8,10 @@ Welcome to the cinema wiki!
 
 ### [API](API)
 
+#### [Endpoint URL](API#endpoint-url)
+
+#### [Movies](API#movies)
+
 ### [Local Installation](Local-Installation)
 
 #### [DB](Local-Installation#db)
