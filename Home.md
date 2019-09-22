@@ -6,6 +6,8 @@ Welcome to the cinema wiki!
 
 ### [Introduction](Introduction)
 
+### [API](API)
+
 ### [Local Installation](Local-Installation)
 
 #### [DB](Local-Installation#db)
