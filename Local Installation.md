@@ -2,8 +2,9 @@
 
 To clone this repository run:
 
-`git clone https://github.com/sposmen/cinema.git` 
+`git clone https://github.com/sposmen/cinema.git`
 
+It was developed in Ruby 2.5.6 (based on Heroku version)
 
 ## DB
 
@@ -31,8 +32,18 @@ To help to generate the schema there are been added some migrations.
 1. Ensure you have the DB create `rake db:create` (by default it handles the `development` environment)
 2. Run the migrations `rake db:migrate`
 
+## Run app
+
+When all previous items have been done. You can run the app through the command:
+
+`rackup`
+
+And the default endpoint will be: `http://0.0.0.0:9292/v1` 
+
 ## Test
 
 To run the test remember to have the DB prepared (`RACK_ENV=test rake db:drop db:create db:migrate`)
 
 Command: `rspec`
+
+### TODO: Add more tests.
